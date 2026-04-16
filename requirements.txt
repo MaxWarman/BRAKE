@@ -2,5 +2,5 @@ cryptography==46.0.7
 deterministic_rsa_keygen==0.0.1
 galois==0.3.6
 numpy==1.25.2
-pycryptodome==3.19.0
+pycryptodome==3.19.1
 sympy==1.12
